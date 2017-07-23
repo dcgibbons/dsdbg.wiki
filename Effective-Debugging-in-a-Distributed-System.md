@@ -18,7 +18,7 @@ Why do we log at all in a distributed system? Why log in any software system, fo
 
 ## Best Practices
 
-* Always log service-level operations
+* [Do Always Log Service-Level Operations](do-always-log-service-level-operations)
 * Quiet log messages only at maturity
 * Provide consistent identifiers for requests so you can track them across systems
 * Structured Elements in log messages

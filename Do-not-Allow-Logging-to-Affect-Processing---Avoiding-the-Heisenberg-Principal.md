@@ -1,5 +1,3 @@
-# Do not Allow Logging to Affect Processing - Avoiding the Heisenberg Principal
-
 Frequently, adding logging can alter the behavior of your application. Logging is
 a relatively expensive operation, especially if your logging library performs
 I/O operations synchronously to your call to it.
@@ -9,7 +7,7 @@ network packet routing. Logging is so expensive in that context that even a sing
 call was 100x more expensive than the regular operation I was attempting to debug.
 
 Even though processing power has continued its natural progression in performance
-forward, this can still be in an issue in timing sensitive code. It is very important
+forward, this can still be an issue in timing sensitive code. It is very important
 to understand the latency relationship between the normal execution of code and
 any I/O operation you may perform; logging is expensive and not free!
 

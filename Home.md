@@ -20,5 +20,7 @@ Most Operating Systems also have their own logging facilities, such as the Windo
 * [Do Use Log Severity Levels Appropriately](do-use-log-severity-levels-appropriately)
 * [Do Audit your Log Messages](do-audit-your-log-messages)
 * [Do Test your Log Messages](do-test-your-log-messages)
+* [Do Not Allow Logging to Affect Processing](do-not-allow-logging-to-affect-processing)
+
 
 

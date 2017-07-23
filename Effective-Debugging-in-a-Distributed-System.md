@@ -8,7 +8,13 @@ This wiki will cover [specific goals](#goals-of-effective-logging) and [best pra
 
 ## Goals of Effective Logging
 
-Why do we log at all in a distributed system or any software system for that matter?
+Why do we log at all in a distributed system? Why log in any software system, for that matter? Logging is usually one of the first debugging techniques software developers learn. Depending upon a variety of factors, a developer may leave the logging technique behind in favor of interactive debuggers, or may continue to use logging as his primary debugging tool. Until the need for debugging a distributed system, long after the initial code is written, appears does the importance of a set of best practices, conventions, and goals become paramount.
+
+* Understanding and tracing the execution of a single operation across a variety of distributed system components, e.g. "this user is logging in." This one is most likely to be used as an interactive debugging tool by a specific developer of operations engineer.
+
+* Tracing behavior long after an operation has occurred for understanding and root-cause analysis. This one is perhaps the most frequent use case, as most systems exhibit failures only occasionally and logging may be required to go back and understand why the system failed.
+
+* Designing a system to be hands-off most of the time, but building it such that it is understandable when something does go wrong.
 
 ## Best Practices
 

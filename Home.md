@@ -18,4 +18,6 @@ Most Operating Systems also have their own logging facilities, such as the Windo
 * Avoid altering behavior with different severity levels
 * Examine log messages as if you were writing them for a 3rd party
 * [Do Audit your Log Messages](do-audit-your-log-messages)
+* [Do Test your Log Messages](do-test-your-log-messages)
+
 

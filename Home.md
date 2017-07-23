@@ -17,6 +17,7 @@ Most Operating Systems also have their own logging facilities, such as the Windo
 * Use line numbers and module names
 * Avoid altering behavior with different severity levels
 * Examine log messages as if you were writing them for a 3rd party
+* [Do Use Log Severity Levels Appropriately](do-use-log-severity-levels-appropriately)
 * [Do Audit your Log Messages](do-audit-your-log-messages)
 * [Do Test your Log Messages](do-test-your-log-messages)
 
